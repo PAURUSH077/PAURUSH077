@@ -6,10 +6,10 @@ Backend Developer • Node.js • Real-Time Systems • AI Projects
 
 <p align="center">
 <a href="https://www.linkedin.com/in/paurush-mishra-m/">
-<img src="https://img.shields.io/badge/LinkedIn-Paurush_Mishra-blue?style=for-the-badge&logo=linkedin" />
+<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin" />
 </a>
 <a href="mailto:paurushrmishra@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
+<img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail" />
 </a>
 </p>
 
@@ -18,7 +18,7 @@ Backend Developer • Node.js • Real-Time Systems • AI Projects
 ## 🚀 About Me
 
 * Backend-focused developer building scalable systems
-* Strong in Node.js, Express, and real-time architectures
+* Strong in Node.js and real-time architectures
 * Experienced with JavaScript, Python, and C++
 * Built AI-based and system design-heavy projects
 * Currently improving system design and backend scalability
@@ -42,18 +42,6 @@ JavaScript • Python • C++ • Node.js • SQL • Git
 * 🧠 **Resume Analyzer** – AI-powered resume scoring & analysis
 * ⚡ **Debatetrix** – Real-time debate platform using WebSockets
 * 🔐 **Auth API** – Scalable authentication system with JWT
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=PAURUSH077&show_icons=true&theme=tokyonight" />
-<br/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=PAURUSH077&theme=tokyonight" />
-<br/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PAURUSH077&layout=compact&theme=tokyonight" />
-</p>
 
 ---
 
