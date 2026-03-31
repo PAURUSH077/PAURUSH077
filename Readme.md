@@ -53,6 +53,14 @@ JavaScript • Python • C++ • Node.js • SQL • Git
 
 ---
 
+## 🔥 GitHub Streak
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=PAURUSH077&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
 ## 📫 Contact
 
 * LinkedIn: https://www.linkedin.com/in/paurush-mishra-m/
